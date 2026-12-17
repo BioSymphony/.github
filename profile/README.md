@@ -42,7 +42,7 @@ and connect configured tools through local commands, APIs, or compute providers.
 [Tool cards](https://github.com/BioSymphony/structure-factory/blob/main/tools/README.md):
 RFdiffusion3, ProteinMPNN, Boltz, Chai-1, and ChimeraX, among other methods.
 
-### [CryoCore](https://github.com/BioSymphony/cryocore) · Work With Cryo-EM Maps And Models
+### [CryoCore](https://github.com/BioSymphony/cryocore) · Work With Cryo-EM And Cryo-ET Maps And Models
 
 Choose processing and validation methods, assess how models fit experimental
 maps, compare conformational states, and prepare structural figures. Try the
@@ -51,7 +51,7 @@ CPU-only review demo before configuring a larger workflow.
 [Software guide](https://github.com/BioSymphony/cryocore/blob/main/docs/tooling-and-licensing.md):
 RELION, CryoSPARC, Phenix, Coot, and ChimeraX workflows and setup requirements.
 
-### [Small Molecules](https://github.com/BioSymphony/small-molecules) · Choose Chemistry Tools For Your Task
+### [Small Molecules](https://github.com/BioSymphony/small-molecules) · Design, Dock, And Plan Synthesis
 
 Match molecular generation, synthesis planning, docking, affinity estimation,
 and property prediction methods to your inputs. Give your agent the method
